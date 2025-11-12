@@ -4,6 +4,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, fil
 
 # Load your JSON data (same folder)
 with open("disk1.json", "r", encoding="utf-8") as f:
+
     data = json.load(f)
 
 # Create dictionary {mobile: user}
@@ -37,3 +38,4 @@ app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, search_by_number
 
 print("✅ Bot is running...")
 app.run_polling()
+
